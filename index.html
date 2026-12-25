@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eye Candy Open Mics</title>
+<meta name="description" content="Comedy open mics in New York City, by day of the week.">
+<meta name="theme-color" content="#ff8a52">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="mics.csv" as="fetch" crossorigin>
+<link rel="preload" href="fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<header><h1 class="title"><span>Eye Candy</span> <span>Open Mics</span></h1></header>
+<main>
+<div class="daynav">
+<button type="button" id="prev" aria-label="Previous day"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 12H5M11 5l-7 7 7 7"/></svg></button>
+<div aria-live="polite"><h2 id="day">&nbsp;</h2><p id="date">&nbsp;</p></div>
+<button type="button" id="next" aria-label="Next day"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 12h15M13 5l7 7-7 7"/></svg></button>
+</div>
+<table>
+<thead class="vh"><tr><th scope="col">Time</th><th scope="col">Mic and venue</th><th scope="col">Links</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<noscript><p class="msg">This page needs JavaScript to show the mic list.</p></noscript>
+</main>
+<footer><a href="info.html">Site info</a></footer>
+</div>
+</body>
+</html>
