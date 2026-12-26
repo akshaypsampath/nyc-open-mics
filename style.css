@@ -20,9 +20,8 @@ a:hover{text-decoration-thickness:2px}
 .wrap{max-width:1120px;margin:0 auto;padding:20px 16px 28px;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
 main{flex:1}
 
-.title{margin:0 0 16px;font:900 min(calc((100vw - 32px)/4.9),122px)/.88 var(--display);text-transform:uppercase}
+.title{margin:0 0 14px;white-space:nowrap;font:900 calc((100vw - 32px)/9.8)/.9 var(--display);text-transform:uppercase}
 .title a{text-decoration:none}
-.title span{display:block}
 
 .daynav{display:flex;align-items:center;gap:8px;margin-bottom:16px}
 .daynav button{flex:none;width:56px;height:56px;border:0;border-radius:6px;background:var(--ink);color:#fff;display:grid;place-items:center;cursor:pointer;touch-action:manipulation}
@@ -55,7 +54,6 @@ footer a{display:inline-block;padding:10px 0;font-weight:600}
 @media (min-width:800px){
   .wrap{padding:36px 56px 36px}
   .title{font-size:min(calc((100vw - 112px)/8.4),118px)}
-  .title span{display:inline}
   .daynav h2{font-size:72px}
   .daynav p{font-size:17px}
   td,th{vertical-align:middle}
